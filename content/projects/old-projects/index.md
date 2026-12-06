@@ -24,8 +24,7 @@ techstack:
     - C/C++
     - Racket
     - PHP
-#live_url: https://hugo-liftoff.netlify.app
-#source_url: https://github.com/wjh18/hugo-liftoff
+
 ---
 
 # Projects On Hold

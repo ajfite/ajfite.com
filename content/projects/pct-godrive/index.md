@@ -20,7 +20,7 @@ project types:
 
 techstack:
     - KiCad
-#live_url: https://hugo-liftoff.netlify.app
+
 source_url: https://git.nclf.net/ajfite/pct-godrive
 ---
 

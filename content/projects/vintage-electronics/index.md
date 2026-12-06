@@ -20,8 +20,7 @@ project types:
 
 techstack:
     - Hardware
-#live_url: https://hugo-liftoff.netlify.app
-#source_url: https://github.com/wjh18/hugo-liftoff
+
 ---
 
 ## Kenwood TS-850s Restoration

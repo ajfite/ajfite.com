@@ -23,7 +23,7 @@ prod:
   stage: build and deploy
 
   script:
-    - hugo --gc --minify --noTimes --noChmod --cleanDestinationDir -b "https://beta.ajfite.com/" -d build-output
+    - hugo --gc --minify --noTimes --noChmod --cleanDestinationDir -b "https://ajfite.com/" -d build-output
     - rsync -avh --delete build-output/ /www/ajfite.com/www/
 
   rules:

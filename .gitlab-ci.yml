@@ -1,6 +1,11 @@
 stages:
   - build and deploy
 
+default:
+  before_script:
+    - git lfs install
+    - git lfs pull
+
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 

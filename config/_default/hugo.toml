@@ -1,6 +1,5 @@
 ### General
 baseURL = 'https://ajfite.com' # Enter your full production URL
-languageCode = 'en-us' # Default
 timeZone = 'America/Los_Angeles' # IANA timezone https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 title = 'AJ Fite' # Site title used throughout site
 
@@ -44,6 +43,9 @@ theme = 'hugo-liftoff'
 # [module]
 # [[module.imports]]
 #     path = 'hugo-liftoff'
+
+[language]
+    locale = 'en-us'
 
 [pagination]
     pagerSize = 10
@@ -137,12 +139,6 @@ theme = 'hugo-liftoff'
   [caches.assets]
     dir = ':resourceDir/_gen'
     maxAge = -1
-  [caches.getcsv]
-    dir = ':cacheDir/:project'
-    maxAge = -1
-  [caches.getjson]
-    dir = ':cacheDir/:project'
-    maxAge = -1
   [caches.images]
     dir = ':resourceDir/_gen'
     maxAge = -1
@@ -154,9 +150,9 @@ theme = 'hugo-liftoff'
   # Default image processing settings
   anchor = 'Smart'
   bgColor = '#ffffff'
-  hint = 'photo'
-  quality = 75
   resampleFilter = 'Box'
+  [jpeg]
+    quality = 75
 
 ### Hugo Pipes
 [minify]
@@ -169,11 +165,11 @@ theme = 'hugo-liftoff'
   minifyOutput = true
   [minify.tdewolff]
     [minify.tdewolff.css]
-      keepCSS2 = true
+      version = 2
       precision = 0
     [minify.tdewolff.html]
       keepComments = false
-      keepConditionalComments = true
+      keepSpecialComments = true
       keepDefaultAttrVals = true
       keepDocumentTags = true
       keepEndTags = true

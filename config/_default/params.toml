@@ -7,8 +7,8 @@ disallow_search_engines = false # Disallow search engine crawling in robots.txt
 favicon = true # Enable favicon, add your favicon files to /static/ directory
 avatar = 'avatar.jpg' # Custom avatar image in /assets/
 grayscale_avatar = false # Add a grayscale filter to the avatar image
-author = 'AJ FIte' # Default author for <head> meta
-description = "Home page for software engineer AJ Fite" # Add a global meta description to <head>
+author = 'AJ Fite' # Default author for <head> meta
+description = "Home page for Seattle based software engineer AJ Fite" # Add a global meta description to <head>
 footer_text = "" # Customize footer text
 fallback_text = "No content available yet. Coming soon." # Fallback text for empty content
 label_drafts = true # Add a label indicator next to the title of any built drafts (dev only)
@@ -66,3 +66,7 @@ about_page_socials = true
   twitter = false
   reddit = true
   email = true
+
+[rssAuthor]
+  name = "AJ Fite"
+  email = "me@ajfite.com"
